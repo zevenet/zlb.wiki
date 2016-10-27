@@ -1,0 +1,9 @@
+# Web access to the ZEVENET Load Balancer
+Once a fresh install of ZEVENET Load Balancer has been performed, you can access through the web GUI in the URL:
+**https://<ZLB_IP_ADDRESS>:444**
+
+With the credentials:
+user: **admin**
+password: **admin**
+
+Don't forget to change the **admin** password once login into the web GUI!
