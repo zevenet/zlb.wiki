@@ -6,7 +6,13 @@ Once a fresh install of ZEVENET Load Balancer has been performed, you can access
 Where *ZLB_IP_ADDRESS* is the IP address configured in the load balancer during the installation.
 
 With the credentials:
-user: **admin**
-password: **admin**
+* For versions less than 5.0:  
+    usuario: **admin**  
+contraseña: **admin**
 
-Don't forget to change the **admin** password once login into the web GUI!
+* For version 5.0 or higher:   
+    usuario: **root**  
+contraseña: **admin**
+
+
+Don't forget to change the **admin**/**root** password once login into the web GUI!
