@@ -7,12 +7,12 @@ Where *ZLB_IP_ADDRESS* is the IP address configured in the load balancer during 
 
 With the credentials:
 * For versions less than 5.0:  
-    usuario: **admin**  
-contraseña: **admin**
+    user: **admin**  
+password: **admin**
 
 * For version 5.0 or higher:   
-    usuario: **root**  
-contraseña: **admin**
+    user: **root**  
+password: **admin**
 
 
 Don't forget to change the **admin**/**root** password once login into the web GUI!
